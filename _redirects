@@ -6,5 +6,11 @@ https://www.roiamedicalgroup.com/*  https://roiamedicalgroup.com/:splat  301!
 /privacidad     /privacidad.html   200
 /cookies        /cookies.html      200
 
+# Web antigua en idiomas
+/es     /  301!
+/es/*   /  301!
+/en     /  301!
+/en/*   /  301!
+
 # Cualquier URL antigua (web anterior en WordPress) va a la portada
 /*    /    301
