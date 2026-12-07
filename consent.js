@@ -52,13 +52,13 @@ var GA_ID = 'G-WQC2KTEKD6';
     }
   }
 
-  var css = '.ck{position:fixed;left:16px;right:16px;bottom:16px;z-index:100;max-width:560px;background:#fff;color:#1E1B18;border-radius:14px;box-shadow:0 12px 40px rgba(22,33,30,.25);padding:22px;font:15px/1.5 Outfit,system-ui,sans-serif;display:none}' +
-    '.ck.on{display:block}.ck h2{font-size:18px;font-weight:500;margin:0 0 6px}.ck p{margin:0 0 14px;color:#4A433C}.ck a{color:#6B5A4A}' +
-    '.ck .row{display:flex;flex-wrap:wrap;gap:10px}.ck button{flex:1 1 140px;min-height:44px;border-radius:999px;font:inherit;cursor:pointer;border:1px solid #1E1B18}' +
-    '.ck .acc,.ck .rej{background:#1E1B18;color:#fff}.ck .cfg{background:#fff;color:#1E1B18}' +
-    '.ck .opts{display:none;border-top:1px solid #E4DDD3;margin:4px 0 14px;padding-top:12px}.ck.cfgon .opts{display:block}' +
-    '.ck label{display:flex;gap:10px;align-items:flex-start;margin-bottom:10px}.ck input{width:18px;height:18px;margin-top:3px;accent-color:#6B5A4A}' +
-    '.ck small{display:block;color:#6B6157}';
+  var css = '.ck{position:fixed;left:16px;right:16px;bottom:16px;z-index:100;max-width:560px;background:#fff;color:#03405B;border-radius:14px;box-shadow:0 12px 40px rgba(22,33,30,.25);padding:22px;font:15px/1.5 Jost,system-ui,sans-serif;display:none}' +
+    '.ck.on{display:block}.ck h2{font-size:18px;font-weight:500;margin:0 0 6px}.ck p{margin:0 0 14px;color:#2E5A6E}.ck a{color:#2E8A97}' +
+    '.ck .row{display:flex;flex-wrap:wrap;gap:10px}.ck button{flex:1 1 140px;min-height:44px;border-radius:999px;font:inherit;cursor:pointer;border:1px solid #03405B}' +
+    '.ck .acc,.ck .rej{background:#03405B;color:#fff}.ck .cfg{background:#fff;color:#03405B}' +
+    '.ck .opts{display:none;border-top:1px solid #D3E8EB;margin:4px 0 14px;padding-top:12px}.ck.cfgon .opts{display:block}' +
+    '.ck label{display:flex;gap:10px;align-items:flex-start;margin-bottom:10px}.ck input{width:18px;height:18px;margin-top:3px;accent-color:#2E8A97}' +
+    '.ck small{display:block;color:#5B7B89}';
   function build() {
     var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
     var d = document.createElement('div');
