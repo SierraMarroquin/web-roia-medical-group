@@ -1,0 +1,7 @@
+# Dominio alias y web antigua
+https://roia.group/*            https://roiamedicalgroup.com/:splat  301!
+https://www.roia.group/*        https://roiamedicalgroup.com/:splat  301!
+https://www.roiamedicalgroup.com/*  https://roiamedicalgroup.com/:splat  301!
+/aviso-legal    /aviso-legal.html  200
+/privacidad     /privacidad.html   200
+/cookies        /cookies.html      200
